@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="31.0452" height="21.6973" viewBox="0 0 31.0452 21.6973" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group">
+<g id="Mask group">
+<mask id="mask0_0_134" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="22">
+<g id="Group_2">
+<path id="Vector" d="M0 0H31.0452V21.6973H0V0Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_0_134)">
+<path id="Vector_2" d="M12.8905 2.37552C13.8926 1.33176 15.2874 0.685409 16.8282 0.685409C18.8827 0.685409 20.6632 1.82737 21.622 3.5289C22.473 3.14826 23.3948 2.95174 24.327 2.95221C28.025 2.95221 31.0268 5.97842 31.0268 9.71265C31.0268 13.4469 28.025 16.4731 24.327 16.4731C23.875 16.4731 23.4345 16.4276 23.003 16.3418C22.1641 17.8377 20.5605 18.8541 18.7343 18.8541C17.9908 18.8556 17.2568 18.6868 16.5885 18.3608C15.7382 20.3592 13.7579 21.7638 11.4524 21.7638C9.04408 21.7638 7.00104 20.245 6.21349 18.1095C5.86298 18.1835 5.50569 18.2207 5.14745 18.2205C2.28262 18.2205 -0.0343557 15.8681 -0.0343557 12.9789C-0.0343557 11.0376 1.00885 9.34745 2.55655 8.43387C2.22821 7.67709 2.05919 6.86075 2.06005 6.03575C2.06005 2.70121 4.7651 0.00616829 8.09789 0.00616829C10.0496 0.00616829 11.7959 0.93687 12.8916 2.38146" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_134)" fill-opacity="0.85"/>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_134" x1="11.1905" y1="0.00616835" x2="18.5196" y2="22.1875" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF8833"/>
+<stop offset="1" stop-color="#CD6012"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,17 @@
+<svg width="1440" height="720" viewBox="0 0 1440 720" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g mask="url(#hm)"><rect width="1440" height="720" fill="url(#hg)"/></g><defs>
+<pattern id="pattern0_0_92" patternUnits="userSpaceOnUse" patternTransform="matrix(37.4123 0 0 64.8 0 0)" preserveAspectRatio="none" viewBox="0 0 49.8831 86.4" width="1" height="1">
+<use xlink:href="#pattern0_0_92_inner" transform="translate(-24.9415 -43.2)"/>
+<use xlink:href="#pattern0_0_92_inner" transform="translate(24.9415 -43.2)"/>
+<use xlink:href="#pattern0_0_92_inner" transform="translate(-49.8831 0)"/>
+<g id="pattern0_0_92_inner">
+<g id="Polygon 10">
+<path d="M20.7846 0L41.5692 12V36L20.7846 48L0 36V12L20.7846 0Z" fill="white" fill-opacity="0.5"/>
+<mask id="stroke0_0_92" fill="white">
+<path d="M20.7846 0L41.5692 12V36L20.7846 48L0 36V12L20.7846 0Z"/>
+</mask>
+<path d="M20.7846 0L41.5692 12V36L20.7846 48L0 36V12L20.7846 0Z" fill="none" stroke-width="2" stroke="white" mask="url(#stroke0_0_92)"/>
+</g>
+</g>
+<use xlink:href="#pattern0_0_92_inner" transform="translate(-24.9415 43.2)"/>
+<use xlink:href="#pattern0_0_92_inner" transform="translate(24.9415 43.2)"/>
+</pattern><linearGradient id="hg" gradientUnits="userSpaceOnUse" x1="35" y1="240" x2="1405" y2="480"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/></linearGradient><mask id="hm" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="720"><rect width="1440" height="720" fill="url(#pattern0_0_92)"/></mask></defs></svg>
